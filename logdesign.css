@@ -1,0 +1,70 @@
+*{
+    margin: auto;
+    padding: auto;
+    
+}
+.loginForm{
+    padding: 50px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);;
+    margin: 100px auto;
+    height: fit-content;
+    width: fit-content;
+    
+}
+.lineDraweHover{
+    border: 2px solid grey;
+    padding: 30px 20px;
+    margin: 10px;
+    width: auto;
+}
+.loginDesign{
+  
+}
+.loginDesign input{
+    
+    border-bottom: 2px solid green;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    outline: none;
+   display: block;
+   margin: 10px;
+   padding: 20px 5px;
+   width: 90%;
+}
+.buttonFields input[type="button"]{
+    background: green;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 90%;
+    padding: 20px 5px;
+}
+.lineDraweHover{
+    margin-top: 50px;
+}
+@media only screen and (max-width: 500px)
+{
+
+    .loginDesign input[type="text"][ type="password"]
+  {
+    margin: 30px;
+    width: 100%;
+    
+  }
+  .buttonFields input[type="button"]
+  {
+    padding: 20px 5px;
+    font-size: 22px;
+    font-weight: 70;
+    margin: 10px 10px;
+    width: 100%;
+  }
+  h3{
+    font-size: 18px;
+    color: green;
+  }
+}
